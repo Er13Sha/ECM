@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(while read:*)",
+      "Bash(do wc:*)",
+      "Read(//c/Users/user/Downloads/Telegram Desktop/ECM/intranetRef/**)",
+      "Bash(done)",
+      "Bash(bc)"
+    ]
+  }
+}
