@@ -1,6 +1,6 @@
 # ecmRef
 
-## Docker
+## Docker, laravel, VueJs
 
 Стек поднимает:
 
